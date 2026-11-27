@@ -2,9 +2,9 @@ THE INVOICE CHASER — free giveaway from the Build It With AI channel (Episode 
 
 USE THIS ONE:
   index.html          — THE FINISHED TOOL. Open it in any browser (works offline).
-                        Click "Load the fictional sample books" to try it, or paste
-                        your own invoices.csv / payments.csv exports. Set the books'
-                        as-of date, press "Run the chaser".
+                        Press "Try the sample business" to try it, or drop in (or
+                        paste) your own invoices.csv / payments.csv exports. Set the
+                        books' as-of date, press "Run the chaser".
 
 SAMPLE BOOKS (entirely fictional — every address is @example.com):
   invoices.csv        — 28 rows for Bentwood Joinery
